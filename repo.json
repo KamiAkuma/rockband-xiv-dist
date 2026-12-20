@@ -3,10 +3,10 @@
         "Author":  "Kami",
         "Name":  "Aether Hero",
         "InternalName":  "AetherHero",
-        "AssemblyVersion":  "0.2.0.1",
-        "TestingAssemblyVersion":  "0.2.0.1",
+        "AssemblyVersion":  "0.2.0.2",
+        "TestingAssemblyVersion":  "0.2.0.2",
         "Punchline":  "[Still under heavy revision] Clone Hero / Rock Band style note highway for any song you own, solo or as a band.",
-        "Description":  "STILL UNDER HEAVY REVISION: some charts are off and things will change. Drop in an MP3/OGG (or a Clone Hero song folder) and play guitar, bass or drums on a top-down note highway. Songs without a chart are auto-charted from the audio. Right-click a player to invite them to a temporary band and play songs together in sync.",
+        "Description":  "STILL UNDER HEAVY REVISION: some charts are off and things will change. Drop in an MP3/OGG (or a Clone Hero song folder) and play guitar, bass or drums on a top-down note highway. Songs without a chart are auto-charted from the audio. Right-click a player to invite them to a temporary band and play songs together in sync. A song pack with charts and videos (no audio) can be downloaded in the song list. We do not own any of the songs, audio, video or art used with it; all rights belong to their creators.",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
         "TestingDalamudApiLevel":  15,
@@ -25,7 +25,7 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1797809177",
-        "Changelog":  "Admin password works (hidden); autoplay scores half and is shown; plugin icon fixed"
+        "LastUpdate":  "1797809934",
+        "Changelog":  "Song pack: download charts, videos and art for the charted songs (add your own audio). Disclaimer added."
     }
 ]

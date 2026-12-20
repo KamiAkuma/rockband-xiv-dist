@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# AIZO / JJK Culling Game colours: blood reds on black (lanes 1-5, then kick and accents)
+palette #ff2a2a #ff7a3d #c4001c #ff9a9a #ff3355
+kick #ffd0d0
+accent #ff2a2a #8a0010

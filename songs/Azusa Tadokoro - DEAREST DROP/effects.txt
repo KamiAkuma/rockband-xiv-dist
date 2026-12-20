@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Chtholly colours: blues with a touch of red (lanes 1-5, then kick and accents)
+palette #4aa8ff #ff4560 #9ad8ff #3f63ff #5fe3ff
+kick #ff7a90
+accent #4aa8ff #3f63ff

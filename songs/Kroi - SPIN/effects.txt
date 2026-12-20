@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# SPIN / Steel Ball Run colours: the spinning steel ball's greens with desert gold (lanes 1-5, then kick and accents)
+palette #3dff6e #c8ff3d #1fbf8f #ffd24a #8affc1
+kick #e8ffd0
+accent #3dff6e #0f5a2a

@@ -1,0 +1,4 @@
+# Aether Hero song effects
+fx getsuga
+# one wave as the guitar solo starts
+cue 216.658
