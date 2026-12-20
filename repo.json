@@ -1,0 +1,31 @@
+[
+    {
+        "Author":  "Kami",
+        "Name":  "Aether Hero",
+        "InternalName":  "AetherHero",
+        "AssemblyVersion":  "0.2.0.0",
+        "TestingAssemblyVersion":  "0.2.0.0",
+        "Punchline":  "[Still under heavy revision] Clone Hero / Rock Band style note highway for any song you own, solo or as a band.",
+        "Description":  "STILL UNDER HEAVY REVISION: some charts are off and things will change. Drop in an MP3/OGG (or a Clone Hero song folder) and play guitar, bass or drums on a top-down note highway. Songs without a chart are auto-charted from the audio. Right-click a player to invite them to a temporary band and play songs together in sync.",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "TestingDalamudApiLevel":  15,
+        "Tags":  [
+                     "music",
+                     "rhythm",
+                     "rockband",
+                     "clonehero",
+                     "band",
+                     "minigame"
+                 ],
+        "IconUrl":  "https://raw.githubusercontent.com/KamiAkuma/rockband-xiv-dist/main/AetherHero/icon.png",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/KamiAkuma/rockband-xiv-dist/main/AetherHero/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/KamiAkuma/rockband-xiv-dist/main/AetherHero/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/KamiAkuma/rockband-xiv-dist/main/AetherHero/latest.zip",
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "DownloadCount":  0,
+        "LastUpdate":  "1797808465",
+        "Changelog":  "First test build: band play, per-instrument difficulty ratings"
+    }
+]
