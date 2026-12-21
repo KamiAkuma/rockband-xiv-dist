@@ -1,0 +1,2 @@
+# Serve every file byte for byte (the plugin checks each download's size and SHA-256).
+* -text
