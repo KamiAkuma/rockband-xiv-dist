@@ -16,9 +16,8 @@ The `songs` folder holds the charts, background videos, cover art and effects fo
 **It has no audio.** In game, open the song list (/ahero) and press **Download song pack**. The songs show up
 marked "needs audio"; add your own copy of each song's audio, then press Rescan:
 
-- Single-file songs: put the audio in the songs folder named `Artist - Title.mp3`, exactly as the song is listed
-  (any audio format works: mp3, ogg, wav, flac, m4a).
-- Folder songs (King Gnu - AIZO, Kroi - SPIN): put the audio inside that song's folder (for example `song.ogg`).
+- Put each song's audio in the songs folder named `Artist - Title.mp3`, exactly as the song is listed (for example
+  `Kroi - SPIN.mp3`). Any audio format works: mp3, ogg, wav, flac, m4a. The files from our Discord are already named right.
 
 Use the same version of the song as the chart (the official release, same length), or the notes will drift.
 
