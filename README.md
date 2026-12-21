@@ -8,6 +8,8 @@ In game: /xlsettings -> Experimental -> Custom Plugin Repositories, add
 
 Save, then install **Aether Hero** from /xlplugins. Updates arrive like any other plugin.
 
+News, bug reports and feedback: https://discord.gg/6ruNhhgVQs (also the Discord button in the song list).
+
 ## Song pack
 
 The `songs` folder holds the charts, background videos, cover art and effects for the songs we've charted.
