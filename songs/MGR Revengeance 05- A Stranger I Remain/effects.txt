@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# A Stranger I Remain / Mistral colours: her crimson hair and blood red on dark steel (lanes 1-5, then kick and accents)
+palette #e0203c #ff6a3d #b01060 #ffb070 #ff3d6e
+kick #ffd6dc
+accent #e0203c #5a0a18
