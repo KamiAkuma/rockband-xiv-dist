@@ -3,8 +3,8 @@
         "Author":  "Kami",
         "Name":  "Aether Hero",
         "InternalName":  "AetherHero",
-        "AssemblyVersion":  "0.2.0.24",
-        "TestingAssemblyVersion":  "0.2.0.24",
+        "AssemblyVersion":  "0.2.0.25",
+        "TestingAssemblyVersion":  "0.2.0.25",
         "Punchline":  "[Still under heavy revision] Clone Hero / Rock Band style note highway for any song you own, solo or as a band.",
         "Description":  "STILL UNDER HEAVY REVISION: some charts are off and things will change. Drop in an MP3/OGG (or a Clone Hero song folder) and play guitar, bass or drums on a top-down note highway. Songs without a chart are auto-charted from the audio. Right-click a player to invite them to a temporary band and play songs together in sync. A song pack with charts and videos (no audio) can be downloaded in the song list. We do not own any of the songs, audio, video or art used with it; all rights belong to their creators. News, bug reports and feedback: https://discord.gg/6ruNhhgVQs",
         "ApplicableVersion":  "any",
@@ -25,7 +25,7 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1797937024",
-        "Changelog":  "Three new songs: VS Blue Encounter, Stand Proud (JoJo Part 3) and One Reason."
+        "LastUpdate":  "1797938766",
+        "Changelog":  "Reworked guitar charts for VS Blue Encounter, Stand Proud and One Reason; difficulty labels now count every note and hold."
     }
 ]
