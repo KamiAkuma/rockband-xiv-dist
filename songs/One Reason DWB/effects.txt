@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Deadman Wonderland colours: Branch of Sin blood red on Shiro's white (lanes 1-5, then kick and accents)
+palette #ff2438 #f2e6e0 #9a0f24 #ff8a4a #ffb3ba
+kick #ffe0e0
+accent #ff2438 #3a0610

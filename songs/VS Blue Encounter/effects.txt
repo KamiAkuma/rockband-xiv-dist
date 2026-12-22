@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Gintama colours: Gintoki's silver and wave blue with a red edge (lanes 1-5, then kick and accents)
+palette #4fb4ff #e8f4ff #2a62ff #ff3b4e #8fe0ff
+kick #ffffff
+accent #4fb4ff #0c1c5a

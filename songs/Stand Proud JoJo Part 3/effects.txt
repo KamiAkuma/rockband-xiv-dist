@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Stardust Crusaders colours: the cover's yellow with JoJo pink and Star Platinum purple (lanes 1-5, then kick and accents)
+palette #ffd21f #ff4fa3 #8a3cff #35c8ff #ffe98a
+kick #fff6c0
+accent #ffd21f #5a1a8a
