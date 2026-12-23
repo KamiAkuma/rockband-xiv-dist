@@ -3,3 +3,5 @@
 palette #ffd21f #ff4fa3 #8a3cff #35c8ff #ffe98a
 kick #fff6c0
 accent #ffd21f #5a1a8a
+# Background video colours: Stardust Crusaders: purple and desert gold
+video #0a0610 #6e5290 #fff2c8

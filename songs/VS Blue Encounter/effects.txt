@@ -3,3 +3,5 @@
 palette #4fb4ff #e8f4ff #2a62ff #ff3b4e #8fe0ff
 kick #ffffff
 accent #4fb4ff #0c1c5a
+# Background video colours: Gintama: sky blue
+video #050a14 #416c9c #e8f3ff

@@ -3,3 +3,5 @@
 palette #e0203c #ff6a3d #b01060 #ffb070 #ff3d6e
 kick #ffd6dc
 accent #e0203c #5a0a18
+# Background video colours: Mistral: night steel blue
+video #06070a #58637a #eef2f8

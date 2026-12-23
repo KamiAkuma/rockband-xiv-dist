@@ -3,3 +3,5 @@
 palette #ff5a1f #e8e8e8 #ffb03a #b01414 #ffffff
 kick #fff0d0
 accent #ff5a1f #2a0808
+# Background video colours: Hellsing: firelight, softer red
+video #0a0405 #7c3c30 #ffe4ca

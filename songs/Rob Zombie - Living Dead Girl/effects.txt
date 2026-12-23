@@ -3,3 +3,5 @@
 palette #7dff3a #ffd21f #ff4a1f #2fae6a #d8ff9a
 kick #fff2c0
 accent #ffb84a #c0281f
+# Background video colours: horror film: sepia
+video #0a0806 #70624a #f2e8d2

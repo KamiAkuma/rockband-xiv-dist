@@ -3,3 +3,5 @@
 palette #4aa8ff #ff4560 #9ad8ff #3f63ff #5fe3ff
 kick #ff7a90
 accent #4aa8ff #3f63ff
+# Background video colours: Chtholly: sky blue
+video #050a14 #4b7ab2 #ebf5ff

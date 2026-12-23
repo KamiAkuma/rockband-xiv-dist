@@ -2,3 +2,5 @@
 fx getsuga
 # one wave as the guitar solo starts
 cue 216.658
+# Background video colours: Bleach: black and white with Getsuga blue
+video #05060c #4c5a7a #eef3ff

@@ -1,0 +1,2 @@
+# Background video colours: Bad Apple: pure black and white
+video #000000 #808080 #ffffff

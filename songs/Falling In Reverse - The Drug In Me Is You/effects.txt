@@ -3,3 +3,5 @@
 palette #ff3048 #dfe8e6 #8fb8b2 #ff7a88 #ffffff
 kick #ffffff
 accent #ff3048 #26332f
+# Background video colours: Angels of Death: grey green
+video #050a09 #4c6c64 #e6f3ef

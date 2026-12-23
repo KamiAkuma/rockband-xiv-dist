@@ -3,3 +3,5 @@
 palette #ff2438 #f2e6e0 #9a0f24 #ff8a4a #ffb3ba
 kick #ffe0e0
 accent #ff2438 #3a0610
+# Background video colours: Deadman Wonderland: prison grey-white
+video #08080a #6c6c76 #f5f5f7
