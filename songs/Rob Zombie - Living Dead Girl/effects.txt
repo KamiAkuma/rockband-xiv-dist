@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Hellbilly Deluxe colours: swamp green and amber eyes on dark red (lanes 1-5, then kick and accents)
+palette #7dff3a #ffd21f #ff4a1f #2fae6a #d8ff9a
+kick #fff2c0
+accent #7dff3a #5a0f14

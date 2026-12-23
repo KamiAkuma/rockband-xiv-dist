@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Cover colours: red scarf and white lettering on charcoal (lanes 1-5, then kick and accents)
+palette #ff2a35 #ffffff #ff8a92 #8a94a8 #ffd0d4
+kick #ffffff
+accent #ff2a35 #14161c

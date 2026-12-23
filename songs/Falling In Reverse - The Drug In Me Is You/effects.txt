@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Cover colours: the red roses on her grey green dress (lanes 1-5, then kick and accents)
+palette #ff3048 #dfe8e6 #8fb8b2 #ff7a88 #ffffff
+kick #ffffff
+accent #ff3048 #26332f

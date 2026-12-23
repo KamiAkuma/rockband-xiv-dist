@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Bone white and black from the cover with shepherd's fire (lanes 1-5, then kick and accents)
+palette #ff5a1f #e8e8e8 #ffb03a #b01414 #ffffff
+kick #fff0d0
+accent #ff5a1f #2a0808
