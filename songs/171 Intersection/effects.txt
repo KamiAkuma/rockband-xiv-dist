@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Cover colours: the yellow lettering and the red vending machine on black (lanes 1-5, then kick and accents)
+palette #ffd800 #ff3a30 #ffffff #ff8a2a #ffe98a
+kick #ffffff
+accent #ffd800 #1a1a1a
