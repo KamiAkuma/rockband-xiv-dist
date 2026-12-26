@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Night City neon: cyan, hot pink, acid yellow, violet, mint (lanes 1-5, then kick and accents)
+palette #22d8ff #ff3d9a #f4f03a #a866ff #5affb0
+kick #ffffff
+accent #22d8ff #3a2466
