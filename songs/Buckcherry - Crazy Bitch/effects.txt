@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Poster colours of the video: hot pink, teal, amber, violet, cream (lanes 1-5, then kick and accents)
+palette #ff3568 #2fe0d0 #ffc233 #a866ff #ffe8ce
+kick #ffffff
+accent #ff3568 #4a1f5e

@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Dusk colours: coral, moon gold, sky blue, violet, cream (lanes 1-5, then kick and accents)
+palette #ff7f6b #ffd98a #7fb8ff #b48cff #fff1d6
+kick #ffffff
+accent #ffd98a #2a2350

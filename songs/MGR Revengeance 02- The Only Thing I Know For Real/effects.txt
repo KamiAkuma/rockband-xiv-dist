@@ -1,0 +1,7 @@
+# Aether Hero song settings
+# The Only Thing I Know For Real / Jetstream Sam colours: desert sunset gold and his red blade (lanes 1-5, then kick and accents)
+palette #ffb030 #ff6a20 #e02030 #ffd890 #ff8c40
+kick #fff0d0
+accent #ffb030 #6a2a08
+# Background video colours: Jetstream Sam: desert sunset amber
+video #0d0805 #8a5c32 #ffe8c6

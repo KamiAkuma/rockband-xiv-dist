@@ -1,0 +1,5 @@
+# Aether Hero song settings
+# Colours of the video: crimson, ice blue, gold, violet, bone (lanes 1-5, then kick and accents)
+palette #ff3b3b #6fd0ff #ffc65a #b46bff #f0ead8
+kick #ffffff
+accent #ff3b3b #1d2f55
